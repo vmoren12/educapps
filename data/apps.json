@@ -469,6 +469,21 @@
       "etiquetes": ["evidència", "guies", "investigació", "recerca"],
       "imatge": "https://vvvsuksrsczuvmswmjaw.supabase.co/storage/v1/object/public/portades/17f78951-5ec5-424d-9b44-c7ebf0ae0684/d8dab502-a46c-46be-9953-8abb06b253c1.webp",
       "afegit": "2026-11-22"
+    },
+    {
+      "id": "csec",
+      "titol": "CSEC",
+      "descripcio": "Eines digitals per aplicar i analitzar el qüestionari sociomètric CESC (Conducta i Experiències Socials a Classe) a secundària.",
+      "url": "https://vmoren12.github.io/CSEC/",
+      "codi": "https://github.com/vmoren12/CSEC.git",
+      "autor": { "nom": "Víctor Moreno" },
+      "ambit": "tutoria",
+      "ambits": ["tutoria"],
+      "nivells": ["eso"],
+      "idiomes": ["ca"],
+      "etiquetes": ["assetjament", "cesc", "conducta", "sociograma"],
+      "imatge": "https://vvvsuksrsczuvmswmjaw.supabase.co/storage/v1/object/public/portades/17f78951-5ec5-424d-9b44-c7ebf0ae0684/390859fd-4dcd-4bc4-b86d-f4186d57e401.webp",
+      "afegit": "2026-12-12"
     }
   ]
 }
