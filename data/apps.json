@@ -484,6 +484,21 @@
       "etiquetes": ["assetjament", "cesc", "conducta", "sociograma"],
       "imatge": "https://vvvsuksrsczuvmswmjaw.supabase.co/storage/v1/object/public/portades/17f78951-5ec5-424d-9b44-c7ebf0ae0684/390859fd-4dcd-4bc4-b86d-f4186d57e401.webp",
       "afegit": "2026-12-12"
+    },
+    {
+      "id": "pupil",
+      "titol": "Pupil",
+      "descripcio": "PUPIL és una aplicació web per fer observacions sistemàtiques de conducta a l'escola.",
+      "url": "https://vmoren12.github.io/pupil/#/",
+      "codi": "https://github.com/vmoren12/pupil",
+      "autor": { "nom": "Víctor Moreno" },
+      "ambit": "tutoria",
+      "ambits": ["tutoria", "eines"],
+      "nivells": ["infantil", "primaria", "eso", "batxillerat", "fp"],
+      "idiomes": ["ca"],
+      "etiquetes": ["observació", "registre"],
+      "imatge": "https://vvvsuksrsczuvmswmjaw.supabase.co/storage/v1/object/public/portades/17f78951-5ec5-424d-9b44-c7ebf0ae0684/43769b33-b383-4931-a4ed-2767e685d97d.webp",
+      "afegit": "2026-12-18"
     }
   ]
 }
